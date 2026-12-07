@@ -2,6 +2,10 @@
 
 # Laravel Rust LGPD Audit Log
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-audit-log?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-audit-log/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-audit-log/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-audit-log/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-lgpd-audit-log?style=flat-square)](LICENSE.md)
+
 The LGPD asks controllers to keep records of their processing (art. 37) and to show the measures they take (art. 6, X). This crate keeps an audit trail of who viewed, changed, deleted or anonymized personal data for [Laravel for Rust](https://laravel.com/rust), over the fields declared on [laravel-rust-lgpd](https://github.com/jeffersongoncalves/laravel-rust-lgpd).
 
 - **Column names, never values:** the log doesn't copy the data it protects.
