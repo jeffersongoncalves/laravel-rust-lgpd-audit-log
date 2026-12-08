@@ -22,8 +22,8 @@ Rust port of [jeffersongoncalves/laravel-lgpd-audit-log](https://github.com/jeff
 
 ```toml
 [dependencies]
-laravel-rust-lgpd = "0.1"
-laravel-rust-lgpd-audit-log = "0.1"
+jeffersongoncalves-laravel-rust-lgpd = "0.1"
+jeffersongoncalves-laravel-rust-lgpd-audit-log = "0.1"
 ```
 
 ```rust
